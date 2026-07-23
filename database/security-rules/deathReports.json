@@ -1,0 +1,4 @@
+{
+  "read": "doc.confirmed == true",
+  "write": false
+}
