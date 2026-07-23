@@ -1,0 +1,9 @@
+{
+  "name": "donationManage",
+  "version": "1.0.0",
+  "description": "物资需求发布/认领/确认；按认领返回 receiveInfo",
+  "main": "index.js",
+  "dependencies": {
+    "wx-server-sdk": "~2.6.3"
+  }
+}

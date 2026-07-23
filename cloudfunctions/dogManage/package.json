@@ -1,0 +1,9 @@
+{
+  "name": "dogManage",
+  "version": "1.0.0",
+  "description": "建/改狗档案（含 preciseLoc）",
+  "main": "index.js",
+  "dependencies": {
+    "wx-server-sdk": "~2.6.3"
+  }
+}

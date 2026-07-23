@@ -1,0 +1,9 @@
+{
+  "name": "medicalRecord",
+  "version": "1.0.0",
+  "description": "挂接就诊记录并写入 dogs.feeUnlocked（医院锚点闸门）",
+  "main": "index.js",
+  "dependencies": {
+    "wx-server-sdk": "~2.6.3"
+  }
+}

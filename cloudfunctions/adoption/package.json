@@ -1,0 +1,9 @@
+{
+  "name": "adoption",
+  "version": "1.0.0",
+  "description": "领养申请/家访/审批/回访提交与逾期标记",
+  "main": "index.js",
+  "dependencies": {
+    "wx-server-sdk": "~2.6.3"
+  }
+}

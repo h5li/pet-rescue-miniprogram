@@ -1,0 +1,9 @@
+{
+  "name": "hospitalAdmin",
+  "version": "1.0.0",
+  "description": "认证医院白名单增改、置 verified",
+  "main": "index.js",
+  "dependencies": {
+    "wx-server-sdk": "~2.6.3"
+  }
+}

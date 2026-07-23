@@ -1,0 +1,9 @@
+{
+  "name": "transfer",
+  "version": "1.0.0",
+  "description": "编辑权转让发起/确认 → 改 owners/orgId",
+  "main": "index.js",
+  "dependencies": {
+    "wx-server-sdk": "~2.6.3"
+  }
+}

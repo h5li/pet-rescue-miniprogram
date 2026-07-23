@@ -1,0 +1,9 @@
+{
+  "name": "statusChange",
+  "version": "1.0.0",
+  "description": "离世/退养上报与确认、异常信号检测",
+  "main": "index.js",
+  "dependencies": {
+    "wx-server-sdk": "~2.6.3"
+  }
+}

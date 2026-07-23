@@ -1,0 +1,59 @@
+# ---------- Node ----------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+.pnpm-store/
+
+# 构建产物
+dist/
+build/
+lib/
+out/
+
+# ---------- 环境变量 / 密钥 ----------
+.env
+.env.local
+.env.*.local
+*.local
+
+# ---------- 微信小程序 ----------
+# 微信开发者工具本地配置（含个人 appid / 编译设置，不宜提交）
+project.private.config.json
+
+# 小程序云开发 / 上传产物
+miniprogram_npm/
+cloudfunctions/*/node_modules/
+
+# 微信开发者工具缓存
+.wechat_devtools/
+
+# ---------- 编辑器 / IDE ----------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ---------- 操作系统 ----------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ---------- 日志 / 临时文件 ----------
+*.log
+logs/
+tmp/
+temp/
+.cache/
+
+# ---------- 测试 / 覆盖率 ----------
+coverage/
+.nyc_output/

@@ -1,0 +1,9 @@
+{
+  "name": "inquiry",
+  "version": "1.0.0",
+  "description": "质询提交/回应/逾期介入",
+  "main": "index.js",
+  "dependencies": {
+    "wx-server-sdk": "~2.6.3"
+  }
+}

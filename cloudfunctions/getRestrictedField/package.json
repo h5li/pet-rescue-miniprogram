@@ -1,0 +1,9 @@
+{
+  "name": "getRestrictedField",
+  "version": "1.0.0",
+  "description": "受限字段读（preciseLoc/receiveInfo）按身份返回",
+  "main": "index.js",
+  "dependencies": {
+    "wx-server-sdk": "~2.6.3"
+  }
+}

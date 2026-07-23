@@ -1,0 +1,9 @@
+{
+  "name": "costShare",
+  "version": "1.0.0",
+  "description": "寄养费平摊参与/退出/核销（feeUnlocked 硬闸门）",
+  "main": "index.js",
+  "dependencies": {
+    "wx-server-sdk": "~2.6.3"
+  }
+}
