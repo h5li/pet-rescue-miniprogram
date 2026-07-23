@@ -25,6 +25,7 @@
 8. **A8 — 内容安全**：所有 UGC（动态、质询、申请表文本、机构简介）提交路径统一经 `security.msgSecCheck`（文本）/ `imgSecCheck`（图片）；骨架预留调用点，P1 接入。
 9. **A9 — 图片/视频**：统一走云存储，集合内存 `fileID` 数组；家访视频、场地视频同理。
 10. **A10 — 城市**：冷启动单城市，城市字段保留但首页筛选先做单城市默认值 + 预留多城市筛选 UI。
+11. **A11 —（P1 落地）受限字段拆到 `*Private` 兄弟集合**：微信云开发安全规则是文档级、无法隐藏单字段。故把 `preciseLoc`、`receiveInfo`、机构 `contact/proofFiles`、医院 `licenseNo/phone/address`、`medicalRecords` 明细等下沉到 `read:false` 的 `dogsPrivate`/`donationsPrivate`/`orgsPrivate`/`hospitalsPrivate` 等集合，主集合保持 `read:true`，受限内容仅经云函数下发。详见 `../database/collections.md`。
 
 ---
 
