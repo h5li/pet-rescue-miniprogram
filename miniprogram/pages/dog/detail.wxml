@@ -1,0 +1,23 @@
+<!-- 狗狗档案详情（需求 6.1 / 6.2 / 第 5 节医院锚点） -->
+<view class="page-pad">
+  <view class="card">
+    <text>档案信息占位（名字/品种/健康/病史/模糊位置/救助医院）</text>
+  </view>
+
+  <!-- 医院锚点：feeUnlocked 后展示已认证医院；否则闸门锁定 -->
+  <view class="card">
+    <block wx:if="{{feeUnlocked}}">
+      <text>救助医院：{{hospitalName}}（已认证）</text>
+    </block>
+    <block wx:else>
+      <text class="muted">该狗需挂接认证医院就诊记录后，方可发起平摊 / 救急 / 物资</text>
+    </block>
+  </view>
+
+  <view class="card">
+    <button bindtap="goUpdates">查看动态</button>
+    <button bindtap="goCostShare" class="{{feeUnlocked ? '' : 'btn-locked'}}" disabled="{{!feeUnlocked}}">寄养费平摊</button>
+    <button bindtap="goDonation" class="{{feeUnlocked ? '' : 'btn-locked'}}" disabled="{{!feeUnlocked}}">物资捐赠</button>
+    <button bindtap="goAdopt">申请领养</button>
+  </view>
+</view>

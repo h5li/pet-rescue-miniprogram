@@ -1,0 +1,10 @@
+<!-- 动态平台（需求 6.2） -->
+<view class="page-pad">
+  <view wx:if="{{canPost}}" class="card">
+    <button bindtap="onPost">发布动态（占位）</button>
+  </view>
+  <view wx:for="{{updates}}" wx:key="_id" class="card">
+    <text>{{item.content}}</text>
+  </view>
+  <view wx:if="{{updates.length === 0}}" class="card muted">暂无动态（骨架占位）</view>
+</view>

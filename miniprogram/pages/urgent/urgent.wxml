@@ -1,0 +1,7 @@
+<!-- 救急 tab（需求 6.5） -->
+<view class="page-pad">
+  <view wx:for="{{dogs}}" wx:key="_id" class="card" data-id="{{item._id}}" bindtap="goDetail">
+    <text>{{item.name}}</text>
+  </view>
+  <view wx:if="{{dogs.length === 0}}" class="card muted">当前没有救急中的小狗（骨架占位）</view>
+</view>

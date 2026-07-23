@@ -1,0 +1,25 @@
+/* 全局样式（骨架占位） */
+page {
+  background: #f6f6f6;
+  font-size: 28rpx;
+  color: #333;
+}
+
+.page-pad {
+  padding: 24rpx;
+}
+
+.card {
+  background: #fff;
+  border-radius: 16rpx;
+  padding: 24rpx;
+  margin-bottom: 20rpx;
+}
+
+.muted {
+  color: #999;
+}
+
+.btn-locked {
+  opacity: 0.5;
+}

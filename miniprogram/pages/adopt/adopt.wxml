@@ -1,0 +1,12 @@
+<!-- 领养申请与回访（需求 6.7 / 6.8 / 6.9） -->
+<view class="page-pad">
+  <view class="card">
+    <button bindtap="onApply">提交领养申请（占位）</button>
+  </view>
+  <view class="card">
+    <button bindtap="onFollowUp">提交回访近况</button>
+    <button bindtap="onReportDeath">离世上报</button>
+    <button bindtap="onReturn">申请退养</button>
+  </view>
+  <view class="card muted">申请表 / 视频家访 / 回访计划为骨架占位，逻辑待 P3</view>
+</view>

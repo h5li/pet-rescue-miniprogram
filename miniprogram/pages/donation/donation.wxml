@@ -1,0 +1,8 @@
+<!-- 物资捐赠（需求 6.4） -->
+<view class="page-pad">
+  <view wx:for="{{items}}" wx:key="_id" class="card">
+    <text>{{item.title}}</text>
+    <button bindtap="onClaim" data-id="{{item._id}}">认领</button>
+  </view>
+  <view wx:if="{{items.length === 0}}" class="card muted">暂无物资需求（骨架占位）</view>
+</view>

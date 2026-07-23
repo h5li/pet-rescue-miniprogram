@@ -1,0 +1,14 @@
+<!-- 我的 -->
+<view class="page-pad">
+  <view class="card">
+    <text wx:if="{{openid}}">已登录（role: {{role}}）</text>
+    <text wx:else class="muted">未登录（login 云函数待 P1 接入）</text>
+  </view>
+  <view class="card">
+    <text>我曾捐助的小狗近况流（占位）</text>
+  </view>
+  <view class="card">
+    <button bindtap="goOrgEntry">机构入驻</button>
+    <button wx:if="{{role === 'admin'}}" bindtap="goAdmin">管理后台</button>
+  </view>
+</view>

@@ -1,0 +1,13 @@
+<!-- 寄养费平摊（需求 6.3 · 第 5 节 feeUnlocked 闸门） -->
+<view class="page-pad">
+  <view wx:if="{{!feeUnlocked}}" class="card muted">
+    该狗需挂接认证医院就诊记录后，方可发起平摊
+  </view>
+  <block wx:else>
+    <view class="card"><text>总额 / 人均 / 参与人 / 核销状态占位</text></view>
+    <view class="card">
+      <button bindtap="onJoin" wx:if="{{!joined}}">参与平摊</button>
+      <button bindtap="onQuit" wx:else>退出平摊</button>
+    </view>
+  </block>
+</view>

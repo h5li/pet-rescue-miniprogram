@@ -1,0 +1,16 @@
+{
+  "miniprogramRoot": "miniprogram/",
+  "cloudfunctionRoot": "cloudfunctions/",
+  "setting": {
+    "urlCheck": true,
+    "es6": true,
+    "enhance": true,
+    "postcss": true,
+    "minified": true,
+    "nodeModules": true
+  },
+  "appid": "touristappid",
+  "projectname": "pet-rescue-miniprogram",
+  "description": "小狗救助领养平台（微信小程序 + 云开发）。类目建议：生活服务-宠物服务。",
+  "libVersion": "latest"
+}
