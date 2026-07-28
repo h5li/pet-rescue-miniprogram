@@ -19,8 +19,11 @@
 - [ ] 按 `database/collections.md`「索引建议」在控制台建索引
 
 ## 4. 部署本里程碑的云函数
-- [ ] 依次「上传并部署」：`login`、`getRestrictedField`、`hospitalAdmin`、`medicalRecord`、`costShare`
-      （每个目录已含 `package.json`，会自动装 `wx-server-sdk`）
+- [ ] 依次「上传并部署」（每个目录含 `package.json`，自动装 `wx-server-sdk`）：
+      - 步骤 1–3：`initDatabase`、`login`、`getRestrictedField`、`hospitalAdmin`、`medicalRecord`、`costShare`
+      - 步骤 4–5：`dogManage`、`updatePost`、`orgManage`、`donationManage`
+- [ ] 说明：`msgSecCheck` 已在 `dogManage`/`updatePost`/`orgManage`/`donationManage` 内实调
+      `cloud.openapi.security.msgSecCheck`；未回填前逻辑已由 DI 单测覆盖（见第 6 节 / npm test）。
 
 ## 5. 冷启动数据
 - [ ] 在 `users` 集合把自己的记录 `role` 手动改成 `admin`（管理员冷启动，见假设 A5）
@@ -36,4 +39,7 @@
 3. 再调 `costShare(join)` → 应返回 `ok:true`（闸门打开）
 4. 非 owner 调 `getRestrictedField(preciseLoc)` → 应 `FORBIDDEN`；owner/admin → 返回精确地址
 
-> 上述 1-3 的判定逻辑已用 `node cloudfunctions/__tests__/gate.test.js` 离线证明（14 条断言全过）。
+5. 机构 `verified=false` 时 `donationManage(publish)` → 应 `ORG_NOT_VERIFIED`；审核通过后可发。
+6. 协议页：`/pages/agreement/agreement?type=user|privacy|adoption|foster` 应正确渲染。
+
+> 上述判定逻辑均已离线证明：`npm test`（汇总 `cloudfunctions/__tests__/`）**90 条断言全过**，无需微信开发者工具。

@@ -1,0 +1,15 @@
+<!-- 协议静态页（用户/隐私/领养/寄养） -->
+<view class="page-pad">
+  <block wx:if="{{found}}">
+    <view class="card">
+      <text style="font-weight:bold;">{{title}}</text>
+      <text class="muted">（更新：{{updatedAt}}）</text>
+    </view>
+    <view wx:for="{{sections}}" wx:key="h" class="card">
+      <text style="font-weight:bold;">{{item.h}}</text>
+      <view><text>{{item.p}}</text></view>
+    </view>
+    <view class="card muted">本文本为占位模板，正式提审前须经法律审核定稿。</view>
+  </block>
+  <view wx:else class="card muted">未找到该协议（type 参数不正确）。</view>
+</view>
